@@ -6,7 +6,7 @@ const PORT = process.env.PORT || 3001;
 app.get("/", (req, res) => {
   res.status(200).json({
     status: "ok",
-    project: "project-1-freestyles APIsss",
+    project: "project-1-freestyles APIsss-test",
     message: "Welcome to Project 1",
   });
 });
